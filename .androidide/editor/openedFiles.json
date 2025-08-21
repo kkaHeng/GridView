@@ -1,0 +1,35 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/表格/grid/src/main/java/com/kkaheng/grid/view/GridView.java",
+      "selection": {
+        "end": {
+          "column": 24,
+          "index": 18877,
+          "line": 615
+        },
+        "start": {
+          "column": 24,
+          "index": 18877,
+          "line": 615
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/表格/app/src/main/java/com/kkaheng/grid/demo/MainActivity.java",
+      "selection": {
+        "end": {
+          "column": 7,
+          "index": 8636,
+          "line": 209
+        },
+        "start": {
+          "column": 7,
+          "index": 8636,
+          "line": 209
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/表格/app/src/main/java/com/kkaheng/grid/demo/MainActivity.java"
+}

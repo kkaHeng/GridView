@@ -1,0 +1,8 @@
+<resources>
+    <!-- 基主题：原生 Material 亮色主题，带 ActionBar -->
+    <style name="Base.AppTheme" parent="android:Theme.Material.Light">
+    </style>
+
+    <!-- 应用真正使用的主题 -->
+    <style name="AppTheme" parent="Base.AppTheme" />
+</resources>

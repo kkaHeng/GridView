@@ -1,0 +1,5 @@
+<resources>
+    <style name="Base.AppTheme" parent="android:Theme.Material">
+        <!-- 夜间配色 -->
+    </style>
+</resources>
